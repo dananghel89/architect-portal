@@ -2,8 +2,8 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "dananghel89/architect-portal",
     "type": "project",
-    "description": "Building Information System: a Laravel admin app for architecture documentation, plans and licenses.",
-    "keywords": ["laravel", "admin", "architecture", "bis"],
+    "description": "Architect Portal: a Laravel admin app where architects check the information, plans and licenses of their properties.",
+    "keywords": ["laravel", "admin", "architecture", "plans", "licenses"],
     "license": "proprietary",
     "require": {
         "php": "^8.3",
