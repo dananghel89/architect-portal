@@ -2,7 +2,7 @@
 
 {{-- page title --}}
 
-@section('title', 'Building Information System')
+@section('title', 'Plans and Licenses for Architects')
 
 {{-- hero section --}}
 
@@ -18,7 +18,7 @@
 			</div>
 
 			<div class="col-md-12">
-				<h1>Building Information System</h1>
+				<h1>Plans and Licenses for Architects</h1>
 				<p class="tagline">Property information, plans and licenses for architects, in one place.</p>
 
 				@auth
@@ -40,7 +40,7 @@
 		<div class="container text-center">
 			<h2>About {{ config('project.site_title') }}</h2>
 
-			<p>{{ config('project.site_title') }} (Building Information System) keeps the documentation of every property in one place. Our staff add the information, plans and licenses of each property, and the architects who work on it open them, download the PDF files and report the progress of their work. There is no public sign-up: staff create every account, so each document stays with the people who need it.</p>
+			<p>{{ config('project.site_title') }} keeps the documentation of every property in one place. Our staff add the information, plans and licenses of each property, and the architects who work on it open them, download the PDF files and report the progress of their work. There is no public sign-up: staff create every account, so each document stays with the people who need it.</p>
 
 			<div class="row stats-row">
 				<div class="stats-col text-center col-md-3 col-sm-6">

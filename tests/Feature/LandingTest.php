@@ -14,12 +14,12 @@ class LandingTest extends TestCase
     {
         $this->get('/')
             ->assertOk()
-            ->assertSee('<title>BIS - Building Information System | Architecture Web Application</title>', false);
+            ->assertSee('<title>Architect Portal - Plans and Licenses for Architects</title>', false);
     }
 
     public function test_terms_of_service_renders()
     {
-        $this->get('/terms-of-service')->assertOk()->assertSee('<title>BIS - Terms of Service', false);
+        $this->get('/terms-of-service')->assertOk()->assertSee('<title>Architect Portal - Terms of Service', false);
         $this->assertSame(url('/terms-of-service'), route('tos'));
     }
 
@@ -28,12 +28,12 @@ class LandingTest extends TestCase
         $this->get('/')->assertSee('href="' . url('/terms-of-service') . '"', false);
     }
 
-    public function test_site_title_and_tagline_come_from_the_config()
+    public function test_site_title_comes_from_the_config()
     {
-        config(['project.site_title' => 'Test Site', 'project.tagline' => 'Test Tagline']);
+        config(['project.site_title' => 'Test Site']);
 
         $this->get('/')
-            ->assertSee('<title>Test Site - Building Information System | Test Tagline</title>', false)
+            ->assertSee('<title>Test Site - Plans and Licenses for Architects</title>', false)
             ->assertSee('© ' . date('Y') . ' Test Site', false);
     }
 

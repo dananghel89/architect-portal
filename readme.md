@@ -70,7 +70,8 @@ Site settings are read from `config/project.php`, which takes them from `.env`:
 
 | `.env` key | Purpose |
 |---|---|
-| `SITE_TITLE`, `SITE_TAGLINE` | Used in page titles, headers and the footer |
+| `SITE_TITLE` | Used in page titles, headers and the footer |
+| `SITE_TAGLINE` | Kept in the config, but not shown on any page now |
 | `CONTACT_EMAIL` | Shown on the landing page; receives the contact form messages |
 | `CONTACT_ADDRESS`, `CONTACT_PHONE` | Optional; shown on the landing page when set (write `\n` in the address for a line break) |
 | `MAP_CENTER_LAT`, `MAP_CENTER_LNG`, `MAP_ZOOM` | Where the maps open when there is nothing to show (default Barcelona) |

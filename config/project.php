@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'site_title' => env('SITE_TITLE', 'BIS'),
+    'site_title' => env('SITE_TITLE', 'Architect Portal'),
     'tagline' => env('SITE_TAGLINE', 'Architecture Web Application'),
 
     'contact_email' => env('CONTACT_EMAIL', 'contact@example.com'),

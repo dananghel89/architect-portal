@@ -14,7 +14,7 @@
 
 			<div class="row">
 				<div class="col-lg-8 offset-lg-2">
-					<p>These terms apply to everyone who uses {{ config('project.site_title') }} (Building Information System). By logging in, you agree to them.</p>
+					<p>These terms apply to everyone who uses {{ config('project.site_title') }}. By logging in, you agree to them.</p>
 
 					<h3>1. The service</h3>
 					<p>{{ config('project.site_title') }} is a private web application where our staff keep the information, plans and licenses of properties, and where the architects who work on those properties can read them, download them and report the status of their work.</p>
