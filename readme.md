@@ -1,6 +1,6 @@
-# BIS Admin
+# Architect Portal
 
-**Building Information System**: a web application where architects check the information, plans and licenses of their properties.
+A web application where architects check the information, plans and licenses of their properties.
 
 Staff add the properties, upload their plans and licenses as PDF files, place them on a map and choose which architects see them. Architects open the properties made visible to them, download the PDFs and report the progress of their work. Every user also has a mailbox (**Alerts**) for their own email account. A public landing page explains the service and has a contact form. It is built with Laravel 13 on PHP 8.4.
 
@@ -52,7 +52,7 @@ The project needs no front-end build step: the admin and landing themes are read
    cp .env.example .env
    php artisan key:generate
    ```
-3. Create an empty MySQL database (named `bis_admin` by default) and set the `DB_*` values in `.env`.
+3. Create an empty MySQL database (named `architect_portal` by default) and set the `DB_*` values in `.env`.
 4. Create the tables, then the first staff (admin) account. The command asks for the name, email and password:
    ```bash
    php artisan migrate
@@ -62,7 +62,7 @@ The project needs no front-end build step: the admin and landing themes are read
    ```bash
    php artisan db:seed
    ```
-6. Point a virtual host at the `public/` folder (`.env.example` uses `http://bis-admin.test`), or run `php artisan serve`. Then log in with the admin account from step 4.
+6. Point a virtual host at the `public/` folder (`.env.example` uses `http://architect-portal.test`), or run `php artisan serve`. Then log in with the admin account from step 4.
 
 ## Configuration
 

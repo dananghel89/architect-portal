@@ -15,7 +15,7 @@
 		} catch (e) {}
 	</script>
 	<link rel="stylesheet" href="{{ asset('admin/assets/main-BW119va0.css') }}">
-	<link rel="stylesheet" href="{{ asset('css/bis-admin.css') }}">
+	<link rel="stylesheet" href="{{ asset('css/app.css') }}">
 </head>
 
 <body class="error-page">

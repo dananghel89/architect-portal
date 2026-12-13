@@ -1,5 +1,5 @@
 /**
- * BIS Admin: ajax forms.
+ * Architect Portal: ajax forms.
  *
  * Sends a <form data-ajax-form> with fetch and shows Laravel's answer without
  * reloading the page. Without JavaScript the form still posts the normal way.

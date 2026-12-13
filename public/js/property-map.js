@@ -1,5 +1,5 @@
 /**
- * BIS Admin: property maps (Leaflet 1.9.4 in public/vendor/leaflet, OpenStreetMap tiles).
+ * Architect Portal: property maps (Leaflet 1.9.4 in public/vendor/leaflet, OpenStreetMap tiles).
  *
  * <div data-map
  *      data-center='{"lat":41.38,"lng":2.16,"zoom":13}'   where to open when there are no markers

@@ -20,7 +20,7 @@
 {{-- Sufee 3.2.1, built once from its source (see README); the file names change with each build. --}}
 <link rel="stylesheet" href="{{ asset('admin/themify-icons/themify-icons.css') }}">
 <link rel="stylesheet" href="{{ asset('admin/assets/main-BW119va0.css') }}">
-<link rel="stylesheet" href="{{ asset('css/bis-admin.css') }}">
+<link rel="stylesheet" href="{{ asset('css/app.css') }}">
 <script type="module" src="{{ asset('admin/assets/main-C9NkpTPF.js') }}"></script>
 <script src="{{ asset('js/ajax-form.js') }}" defer></script>
 

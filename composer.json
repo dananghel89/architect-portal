@@ -1,6 +1,6 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "dananghel89/bis-admin",
+    "name": "dananghel89/architect-portal",
     "type": "project",
     "description": "Building Information System: a Laravel admin app for architecture documentation, plans and licenses.",
     "keywords": ["laravel", "admin", "architecture", "bis"],
